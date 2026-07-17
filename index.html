@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Story ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+
+<div id="hearts"></div>
+
+<!-- Loading Screen -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-heart">
+
+            ❤️
+
+        </div>
+
+        <h1>
+
+            Loading Memories...
+
+        </h1>
+
+        <p id="loadingText">
+
+            Preparing something special...
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Password Screen -->
+
+<section id="password-screen">
+
+<div class="password-card">
+
+<h3>
+
+Before you enter...
+
+</h3>
+
+<h1>
+
+Every beautiful story has a beginning.
+
+</h1>
+
+<p>
+
+Can you remember ours?
+
+</p>
+
+<div class="date-inputs">
+
+<input id="month" placeholder="Month">
+
+<input id="day" placeholder="Day">
+
+<input id="year" placeholder="Year">
+
+</div>
+
+<button id="unlockBtn">
+
+Unlock Our Story ❤️
+
+</button>
+
+<p id="errorMessage"></p>
+
+</div>
+
+</section>
+
+<!-- Website -->
+
+<main id="website">
+
+<section class="hero">
+
+    <div class="hero-bg">
+        <img src="assets/hero.png" alt="Our Photo">
+    </div>
+
+    <div class="hero-dark"></div>
+
+    <div class="hero-content">
+
+        <p class="hero-date">
+            July 17, 2026
+        </p>
+
+        <h1>
+            Happy
+            <br>
+            7th Monthsary
+        </h1>
+
+        <h2>
+            Arkeen ❤️
+        </h2>
+
+        <p class="hero-description">
+            Every day with you has become one of my favorite memories.
+        </p>
+
+<button class="hero-button" id="startStory">
+    Begin Our Story ❤️
+</button>
+
+    </div>
+
+    <div class="scroll-indicator">
+        ↓
+    </div>
+
+</section>
+<section class="journey">
+
+    <div class="journey-container">
+
+        <p class="section-title">
+            ❤️ Together Since
+        </p>
+
+        <h2 class="journey-date">
+            December 17, 2025
+        </h2>
+
+        <div class="relationship-counter">
+
+            <div class="counter-card">
+                <span id="months">0</span>
+                <small>Months</small>
+            </div>
+
+            <div class="counter-card">
+                <span id="days">0</span>
+                <small>Days</small>
+            </div>
+
+            <div class="counter-card">
+                <span id="hours">0</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="counter-card">
+                <span id="minutes">0</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="counter-card">
+                <span id="seconds">0</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+        <p class="journey-quote">
+
+            Every second spent with you
+            became another reason to love you.
+
+        </p>
+
+    </div>
+
+</section>
+<section class="timeline">
+
+    <div class="timeline-header">
+        <h2>❤️ Our Story</h2>
+        <p>Every memory became another reason to love you.</p>
+    </div>
+
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item left">
+        <div class="timeline-card">
+            <img src="assets/photo1.jpg" alt="">
+            <h3>The Beginning</h3>
+            <p>December 17, 2025 — The day our story began.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="timeline-card">
+            <img src="assets/photo2.jpg" alt="">
+            <h3>Our Adventures</h3>
+            <p>Every call, every laugh, every moment became a memory.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item left">
+        <div class="timeline-card">
+            <img src="assets/photo3.jpg" alt="">
+            <h3>Today</h3>
+            <p>Seven months later, I'd still choose you every single time.</p>
+        </div>
+    </div>
+
+</section>
+<section class="letter-section">
+
+    <div class="letter-intro">
+        <h2>I wrote something for you ❤️</h2>
+        <p>Open it whenever you're ready.</p>
+    </div>
+
+    <div class="envelope-container">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-flap"></div>
+<div class="wax-seal" id="seal">
+    ❤️
+</div>
+            <div class="letter-paper">
+
+                <h3>Dear Arkeen,</h3>
+
+                <p id="typed-letter"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="final-scene">
+
+    <div class="final-background">
+        <img src="assets/final-photo.jpg" alt="Final Memory">
+    </div>
+
+    <div class="final-overlay"></div>
+
+    <div class="stars"></div>
+
+    <div class="final-content">
+
+        <p class="final-small">
+            ❤️ Thank you for these beautiful
+            <span id="monthsFinal">7</span> months.
+        </p>
+
+        <h1>I'd Still Choose You.</h1>
+
+        <p class="final-message">
+
+            No matter where life takes us,
+
+            <br><br>
+
+            I'll always be grateful that our paths crossed.
+
+            <br><br>
+
+            Thank you for every laugh,
+            every call,
+            every memory,
+            and every little moment that became part of our story.
+
+            <br><br>
+
+            Happy 7th Monthsary.
+
+            <br><br>
+
+            Forever yours,
+
+            <strong>Erl ❤️</strong>
+
+        </p>
+
+        <div class="ending-photo">
+            <img src="assets/final-photo2.jpg" alt="Us">
+        </div>
+
+        <p class="ending-quote">
+            "Every love story is beautiful.
+            <br>
+            Ours is my favorite."
+        </p>
+
+        <p class="ending-signature">
+            Made with all my love,
+            <br>
+            ❤️ Erl
+        </p>
+
+        <p class="final-date">
+            December 17, 2025 — Forever ❤️
+        </p>
+
+    </div>
+
+</section>
+<!-- NEXT SECTION GOES HERE -->
+
+</main>
+
+<audio id="bgMusic" preload="auto" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
